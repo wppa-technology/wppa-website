@@ -1,0 +1,120 @@
+@font-face{font-family:"Big Shoulders";src:url(../fonts/big-shoulders.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url(../fonts/libre-franklin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* Colors come from the WPPA marks: baseball red, softball navy and gold. */
+:root{--red:#c4161c;--deep:#8f0d12;--navy:#14264a;--gold:#ffd12e;--ink:#1b1d22;--quiet:#5a5f69;--line:#d9dbe0;--paper:#fff;--wash:#f3f4f6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.6 "Libre Franklin",system-ui,sans-serif}
+h1,h2,h3{font-family:"Big Shoulders","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(2.4rem,6vw,4rem)}h2{font-size:clamp(1.9rem,4vw,2.6rem)}h3{font-size:1.6rem}h4{font-size:1.1rem;margin:1.5em 0 .4em}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--red);text-underline-offset:.18em}a:hover{color:var(--deep)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 0 0 2px var(--navy)}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+.quiet{color:var(--quiet)}
+.skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:9}
+
+.preview{margin:0;padding:.6rem 1.25rem;background:var(--gold);color:var(--navy);text-align:center;font-size:.95rem}.preview a{color:var(--navy)}
+.top{background:var(--red);color:#fff;position:relative;z-index:5}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+.brand img{width:118px;margin-block:.35rem}
+.top nav{display:flex;align-items:center;gap:.25rem}
+.top summary,.solo,.menu{font-family:"Big Shoulders",sans-serif;font-weight:700;font-size:1.35rem;color:#fff;padding:.55rem .8rem;cursor:pointer;text-decoration:none;list-style:none;border:0;background:none}
+.top summary::-webkit-details-marker{display:none}
+.top summary::after{content:"";display:inline-block;width:.42em;height:.42em;border:solid;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-.15em,-.15em);margin-left:.5em}
+.top summary:hover,.solo:hover,.top details[open] summary{background:var(--deep);color:#fff}
+.top details{position:relative}
+.top details ul{position:absolute;top:100%;left:0;margin:0;padding:.5rem 0;list-style:none;background:var(--navy);width:15rem}
+.top details:nth-last-of-type(-n+2) ul{left:auto;right:0}
+.top li a{display:block;padding:.55rem 1.1rem;color:#fff;text-decoration:none}
+.top li a:hover,.top li a[aria-current]{background:var(--gold);color:var(--navy)}
+.menu{display:none}
+
+.hero{position:relative;color:#fff;background:var(--navy);overflow:hidden}
+.hero>img{width:100%;height:clamp(24rem,58vw,38rem);object-fit:cover;object-position:35% 60%}
+.hero::after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,#0b1428e0 75%)}
+.hero .wrap{position:absolute;inset:auto 0 0;z-index:1;padding-bottom:8.5rem}
+.hero h1{max-width:15em;margin:0}
+.board{margin-top:-6rem;position:relative;z-index:2}
+.panel{background:var(--red);color:#fff;display:grid;grid-template-columns:1.1fr 1fr;border:6px solid #fff;outline:6px solid var(--red)}
+.panel>div{padding:1.75rem 2rem}.panel h2{font-size:1.7rem}.panel a:not(.btn){color:#fff;margin-right:1rem}
+.status{background:var(--deep)}
+.big{font-family:"Big Shoulders",sans-serif;font-weight:800;font-size:clamp(2rem,4vw,3rem);line-height:1;margin:0 0 .3em}
+.acts{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;padding:.7rem 1.2rem;text-decoration:none}
+.btn:hover{background:var(--navy);color:#fff}.btn.soft{background:#fff}.btn.soft:hover{background:var(--navy)}
+.btn.line{background:none;box-shadow:inset 0 0 0 2px var(--navy)}
+.next ol{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.7rem}
+.next li{display:grid;grid-template-columns:3.6rem 1fr;gap:1rem;align-items:center;line-height:1.35}
+.tile{background:#10131a;text-align:center;font-size:.85rem;padding:.25rem 0 .35rem;line-height:1.1}
+.tile b{display:block;font:800 1.9rem/1 "Big Shoulders",sans-serif}
+
+main>section{padding-block:3.5rem}main>.hero,main>.board{padding-block:0}
+.programs .two{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.two article{padding:2rem;display:grid;grid-template-columns:9rem 1fr;column-gap:1.75rem;align-content:start}
+.two img{grid-row:1/3}.two p,.two h3{margin:0}.two h3{align-self:end;font-size:2rem;margin-bottom:.35rem}
+.base{background:var(--wash)}.softb{background:var(--navy);color:#fff}.softb a,.softb a:hover{color:var(--gold)}
+.more{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}.more p{margin:0}.more h3{margin-bottom:.25rem}
+.lead{background:var(--navy);color:#fff}.lead a{color:var(--gold)}
+.scores{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1px;background:#ffffff40;margin:1.5rem 0}
+.lead .scores a{background:var(--navy);color:#fff}
+.scores a{display:grid;grid-template-columns:1fr auto;gap:.15rem 1rem;padding:1rem 1.15rem;text-decoration:none;align-items:end}
+.lab{grid-column:1/-1;font-weight:600;color:var(--gold)}
+.team{font:700 1.45rem/1.1 "Big Shoulders",sans-serif}.rec{font:800 1.9rem/1 "Big Shoulders",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lead .scores a:hover{background:var(--deep)}
+.plain{background:var(--line);border:1px solid var(--line);grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}.plain a{background:#fff;color:var(--ink)}.plain .lab{color:var(--red)}.plain a:hover{background:var(--wash);color:var(--ink)}
+.team.quiet{font:400 1rem/1.4 "Libre Franklin",sans-serif}
+.split{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:center}.split ul{padding-left:1.2rem}
+.sponsors{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));gap:1rem 1.5rem}
+.sponsors li{display:grid;place-items:center;height:5.5rem}.sponsors img{max-height:5rem;width:auto;max-width:100%}
+.sponsors a{display:grid;place-items:center;height:100%}
+
+.title{background:var(--navy);color:#fff;padding-block:2.6rem 2.2rem}.title h1{margin:0;max-width:18em}
+.body{padding-block:2.5rem 4.5rem}
+.body>p,.body>ul:not([class]),.body>ol:not([class]),.body>h4{max-width:44rem}
+.body>h2{margin-top:1.7em;max-width:24em}.body>h2:first-child,.body>h3:first-child,.body>.pick+h2{margin-top:0}.body>h3{margin-top:1.5em}
+.body>h2+h3{margin-top:.6em}
+.body li{margin-block:.3em}.body p,.body li{overflow-wrap:anywhere}
+.body figure{margin:1.75rem 0;max-width:44rem}.body figure img{max-height:34rem;width:auto}
+figcaption{color:var(--quiet);font-size:.95rem;margin-top:.5rem}
+.scroll{overflow-x:auto;margin-block:1.5rem}
+table{border-collapse:collapse;width:100%}
+.scroll table{max-width:60rem}
+.scroll th,.scroll td{text-align:left;vertical-align:top;padding:.6rem .9rem .6rem 0;border-bottom:1px solid var(--line)}
+.scroll th{border-bottom:3px solid var(--red)}
+.scroll td:nth-last-child(n+8){font-weight:700}
+.scoreboard{background:var(--red);color:#fff;padding:1.1rem;max-width:56rem;border:5px solid #fff;outline:5px solid var(--red);margin:1rem 5px 1.5rem}
+.scoreboard th,.scoreboard td{padding:.5rem .6rem;text-align:center;font-variant-numeric:tabular-nums;border-bottom:1px solid #ffffff38}
+.scoreboard thead th{font-weight:600}.scoreboard th:nth-child(2){text-align:left}
+.scoreboard tbody th,.scoreboard tbody td{font:700 1.35rem/1.15 "Big Shoulders",sans-serif}
+.scoreboard tbody tr:last-child>*{border:0}
+.scoreboard tbody td:nth-child(n+3){background:#10131a;border-left:4px solid var(--red)}
+.pick{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:2rem}
+.pick a{padding:.5rem .95rem;text-decoration:none;font-weight:600;box-shadow:inset 0 0 0 1px var(--line)}
+.pick a[aria-current]{background:var(--navy);color:#fff}.pick a:hover{box-shadow:inset 0 0 0 2px var(--navy)}
+.dates{list-style:none;padding:0;margin:1rem 0 2.5rem;max-width:56rem}
+.dates li{display:grid;grid-template-columns:19rem 1fr;gap:.2rem 1.5rem;padding:.75rem 0;border-bottom:1px solid var(--line);margin:0}
+.dates time{font-weight:700}.dates .past{color:var(--quiet)}.dates .past time{font-weight:400}
+.people{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(18rem,1fr));gap:1.5rem 2rem}
+.people li{display:grid}.people a{overflow-wrap:anywhere}
+.parks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,24rem),1fr));gap:3rem 2.5rem}.parks h2{margin-bottom:.2em}.parks p{margin-top:0}
+.tiers{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:2rem}.tiers section{background:var(--wash);padding:1.75rem}.tiers .big{color:var(--red)}
+
+.foot{background:#10131a;color:#e6e8ec;padding-block:3rem 1.5rem}.foot a{color:#fff}
+.cols{display:grid;grid-template-columns:auto 1.4fr 1fr 1fr;gap:2.5rem}.cols img{width:150px}
+.foot ul{list-style:none;margin:0;padding:0;line-height:2}.foot address{font-style:normal}
+.fine{font-size:.9rem;color:#b4b8c1;margin-top:2.5rem}
+
+@media(max-width:900px){
+ .menu{display:block}.top nav{display:none;position:absolute;inset:100% 0 auto;background:var(--deep);flex-direction:column;align-items:stretch;gap:0;padding:.5rem 0 1rem}
+ .top nav.open{display:flex}.top details ul{position:static;width:auto;background:none;padding:0 0 .5rem .8rem}
+ .top summary,.solo{padding:.75rem 1.25rem}
+ .panel,.programs .two,.more,.split,.tiers{grid-template-columns:1fr}.split{gap:1.5rem}.more{gap:1.25rem}
+ .cols{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+ .two article{grid-template-columns:6rem 1fr;padding:1.4rem 1.1rem;column-gap:1.1rem}.panel>div{padding:1.4rem 1.2rem}
+ .hero .wrap{padding-bottom:7.2rem}.cols{grid-template-columns:1fr}.opt{display:none}
+ .scoreboard{padding:.5rem}.scoreboard th,.scoreboard td{padding:.45rem .35rem}.scoreboard tbody th,.scoreboard tbody td{font-size:1.15rem}
+ .dates li{grid-template-columns:1fr}
+}

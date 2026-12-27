@@ -1,0 +1,52 @@
+{
+ "divisionId": 1042899,
+ "updated": "2026-12-27",
+ "source": "wppachicago.org snapshot",
+ "teams": [
+  {
+   "rank": 1,
+   "team": "14U Aces",
+   "wins": 10,
+   "losses": 2,
+   "ties": 0,
+   "runsFor": 153,
+   "runsAgainst": 77
+  },
+  {
+   "rank": 2,
+   "team": "14U Vols",
+   "wins": 6,
+   "losses": 6,
+   "ties": 1,
+   "runsFor": 104,
+   "runsAgainst": 127
+  },
+  {
+   "rank": 3,
+   "team": "14U Huskies",
+   "wins": 5,
+   "losses": 6,
+   "ties": 1,
+   "runsFor": 133,
+   "runsAgainst": 111
+  },
+  {
+   "rank": 4,
+   "team": "14U Fuego",
+   "wins": 5,
+   "losses": 6,
+   "ties": 1,
+   "runsFor": 95,
+   "runsAgainst": 146
+  },
+  {
+   "rank": 5,
+   "team": "14U Party Animals",
+   "wins": 3,
+   "losses": 8,
+   "ties": 1,
+   "runsFor": 109,
+   "runsAgainst": 130
+  }
+ ]
+}

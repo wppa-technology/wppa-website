@@ -1,0 +1,132 @@
+[
+  {
+    "group": "Executive Officers",
+    "people": [
+      {
+        "name": "Joe Negussie",
+        "role": "President",
+        "email": "president@wppachicago.org"
+      },
+      {
+        "name": "Jen Gingrass",
+        "role": "VP – Operations, Secretary",
+        "email": "secretary@wppachicago.org"
+      },
+      {
+        "name": "Dan Stone",
+        "role": "VP – Treasurer",
+        "email": "treasurer@wppachicago.org"
+      },
+      {
+        "name": "Shannon Poe",
+        "role": "VP – Scheduling",
+        "email": "scheduling@wppachicago.org"
+      },
+      {
+        "name": "Lauren Chodak",
+        "role": "VP – Marketing/Sponsorship",
+        "email": "marketing@wppachicago.org"
+      }
+    ]
+  },
+  {
+    "group": "Commissioners (Baseball)",
+    "people": [
+      {
+        "name": "Ryan Fischer",
+        "role": "Rookie Commissioner",
+        "email": "rookie@wppachicago.org"
+      },
+      {
+        "name": "Kevin Schneider",
+        "role": "Junior Commissioner",
+        "email": "junior@wppachicago.org"
+      },
+      {
+        "name": "Eugene Weissberger",
+        "role": "Minor Commissioner",
+        "email": "minor@wppachicago.org"
+      },
+      {
+        "name": "Matt James",
+        "role": "Major Commissioner",
+        "email": "major@wppachicago.org"
+      },
+      {
+        "name": "Andy Saur",
+        "role": "Senior Commissioner",
+        "email": "senior@wppachicago.org"
+      },
+      {
+        "name": "Gerry Cadava",
+        "role": "Liberty Commissioner",
+        "email": "liberty@wppachicago.org"
+      },
+      {
+        "name": "Jake Siddall",
+        "role": "Fall Baseball Commissioner",
+        "email": "fallbaseball@wppachicago.org"
+      }
+    ]
+  },
+  {
+    "group": "Commissioners (Softball)",
+    "people": [
+      {
+        "name": "Laura Christman",
+        "role": "8U & 10U Commissioner",
+        "email": "8u10usoftball@wppachicago.org"
+      },
+      {
+        "name": "Stuart Lange",
+        "role": "12U & 14U Commissioner",
+        "email": "12u14usoftball@wppachicago.org"
+      },
+      {
+        "name": "Breanne Hosford",
+        "role": "Fall Softball Commissioner",
+        "email": "fallsoftball@wppachicago.org"
+      }
+    ]
+  },
+  {
+    "group": "Directors",
+    "people": [
+      {
+        "name": "Rob McMahon",
+        "role": "Equipment",
+        "email": "equipment@wppachicago.org"
+      },
+      {
+        "name": "Chris Emerson",
+        "role": "Fields",
+        "email": "fields@wppachicago.org"
+      },
+      {
+        "name": "Supna Reilly",
+        "role": "Registration",
+        "email": "registration@wppachicago.org"
+      },
+      {
+        "name": "Tim Kearney",
+        "role": "Technology",
+        "email": "technology@wppachicago.org"
+      },
+      {
+        "name": "Brandon Norder",
+        "role": "Travel Softball Coordinator",
+        "email": "travelsoftball@wppachicago.org"
+      },
+      {
+        "name": "Peter Adams",
+        "role": "Travel Baseball Coordinator",
+        "email": "travelcommunications@wppachicago.org"
+      },
+      {
+        "name": "Gabriel Morales",
+        "role": "Travel Baseball Commissioner",
+        "email": "travelbaseball@wppachicago.org"
+      }
+    ]
+  }
+]

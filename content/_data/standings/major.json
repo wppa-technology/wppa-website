@@ -1,0 +1,187 @@
+{
+ "divisionId": 1042146,
+ "updated": "2026-12-27",
+ "source": "wppachicago.org snapshot",
+ "teams": [
+  {
+   "rank": 1,
+   "team": "Major Braves",
+   "wins": 12,
+   "losses": 3,
+   "ties": 0,
+   "runsFor": 158,
+   "runsAgainst": 97
+  },
+  {
+   "rank": 2,
+   "team": "Major Mets",
+   "wins": 12,
+   "losses": 3,
+   "ties": 0,
+   "runsFor": 104,
+   "runsAgainst": 67
+  },
+  {
+   "rank": 3,
+   "team": "Major Dodgers",
+   "wins": 10,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 104,
+   "runsAgainst": 75
+  },
+  {
+   "rank": 4,
+   "team": "Major Rays",
+   "wins": 10,
+   "losses": 5,
+   "ties": 1,
+   "runsFor": 144,
+   "runsAgainst": 119
+  },
+  {
+   "rank": 5,
+   "team": "Major Phillies",
+   "wins": 7,
+   "losses": 4,
+   "ties": 1,
+   "runsFor": 88,
+   "runsAgainst": 70
+  },
+  {
+   "rank": 6,
+   "team": "Major Angels",
+   "wins": 8,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 105,
+   "runsAgainst": 63
+  },
+  {
+   "rank": 7,
+   "team": "Major Marlins",
+   "wins": 8,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 120,
+   "runsAgainst": 87
+  },
+  {
+   "rank": 8,
+   "team": "Major Orioles",
+   "wins": 8,
+   "losses": 5,
+   "ties": 1,
+   "runsFor": 90,
+   "runsAgainst": 98
+  },
+  {
+   "rank": 9,
+   "team": "Major Reds",
+   "wins": 8,
+   "losses": 6,
+   "ties": 0,
+   "runsFor": 132,
+   "runsAgainst": 86
+  },
+  {
+   "rank": 10,
+   "team": "Major Rangers",
+   "wins": 8,
+   "losses": 7,
+   "ties": 1,
+   "runsFor": 143,
+   "runsAgainst": 129
+  },
+  {
+   "rank": 11,
+   "team": "Major Red Sox",
+   "wins": 7,
+   "losses": 8,
+   "ties": 0,
+   "runsFor": 85,
+   "runsAgainst": 90
+  },
+  {
+   "rank": 12,
+   "team": "Major Brewers",
+   "wins": 6,
+   "losses": 7,
+   "ties": 0,
+   "runsFor": 119,
+   "runsAgainst": 102
+  },
+  {
+   "rank": 13,
+   "team": "Major Royals",
+   "wins": 6,
+   "losses": 7,
+   "ties": 0,
+   "runsFor": 105,
+   "runsAgainst": 135
+  },
+  {
+   "rank": 14,
+   "team": "Major Blue Jays",
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "runsFor": 103,
+   "runsAgainst": 96
+  },
+  {
+   "rank": 15,
+   "team": "Major Cubs",
+   "wins": 5,
+   "losses": 7,
+   "ties": 1,
+   "runsFor": 74,
+   "runsAgainst": 94
+  },
+  {
+   "rank": 16,
+   "team": "Major Giants",
+   "wins": 5,
+   "losses": 8,
+   "ties": 1,
+   "runsFor": 87,
+   "runsAgainst": 98
+  },
+  {
+   "rank": 17,
+   "team": "Major Tigers",
+   "wins": 3,
+   "losses": 9,
+   "ties": 0,
+   "runsFor": 72,
+   "runsAgainst": 131
+  },
+  {
+   "rank": 18,
+   "team": "Major White Sox",
+   "wins": 2,
+   "losses": 11,
+   "ties": 1,
+   "runsFor": 91,
+   "runsAgainst": 169
+  },
+  {
+   "rank": 19,
+   "team": "Major Yankees",
+   "wins": 2,
+   "losses": 11,
+   "ties": 1,
+   "runsFor": 63,
+   "runsAgainst": 126
+  },
+  {
+   "rank": 20,
+   "team": "Major Padres",
+   "wins": 2,
+   "losses": 11,
+   "ties": 0,
+   "runsFor": 72,
+   "runsAgainst": 127
+  }
+ ]
+}

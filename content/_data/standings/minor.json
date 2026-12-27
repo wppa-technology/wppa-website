@@ -1,0 +1,232 @@
+{
+ "divisionId": 1042145,
+ "updated": "2026-12-27",
+ "source": "wppachicago.org snapshot",
+ "teams": [
+  {
+   "rank": 1,
+   "team": "Minor Astros",
+   "wins": 14,
+   "losses": 2,
+   "ties": 0,
+   "runsFor": 135,
+   "runsAgainst": 67
+  },
+  {
+   "rank": 2,
+   "team": "Minor Brewers",
+   "wins": 13,
+   "losses": 2,
+   "ties": 0,
+   "runsFor": 136,
+   "runsAgainst": 59
+  },
+  {
+   "rank": 3,
+   "team": "Minor White Sox",
+   "wins": 10,
+   "losses": 4,
+   "ties": 1,
+   "runsFor": 110,
+   "runsAgainst": 96
+  },
+  {
+   "rank": 4,
+   "team": "Minor Cubs",
+   "wins": 9,
+   "losses": 4,
+   "ties": 0,
+   "runsFor": 116,
+   "runsAgainst": 88
+  },
+  {
+   "rank": 5,
+   "team": "Minor Twins",
+   "wins": 10,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 115,
+   "runsAgainst": 106
+  },
+  {
+   "rank": 6,
+   "team": "Minor Padres",
+   "wins": 9,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 134,
+   "runsAgainst": 81
+  },
+  {
+   "rank": 7,
+   "team": "Minor Phillies",
+   "wins": 10,
+   "losses": 6,
+   "ties": 0,
+   "runsFor": 140,
+   "runsAgainst": 82
+  },
+  {
+   "rank": 8,
+   "team": "Minor Braves",
+   "wins": 8,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 95,
+   "runsAgainst": 87
+  },
+  {
+   "rank": 9,
+   "team": "Minor Angels",
+   "wins": 8,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 108,
+   "runsAgainst": 94
+  },
+  {
+   "rank": 10,
+   "team": "Minor Rangers",
+   "wins": 8,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 81,
+   "runsAgainst": 70
+  },
+  {
+   "rank": 11,
+   "team": "Minor Marlins",
+   "wins": 7,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 78,
+   "runsAgainst": 77
+  },
+  {
+   "rank": 12,
+   "team": "Minor Mariners",
+   "wins": 8,
+   "losses": 7,
+   "ties": 0,
+   "runsFor": 114,
+   "runsAgainst": 77
+  },
+  {
+   "rank": 13,
+   "team": "Minor Tigers",
+   "wins": 6,
+   "losses": 7,
+   "ties": 0,
+   "runsFor": 87,
+   "runsAgainst": 89
+  },
+  {
+   "rank": 14,
+   "team": "Minor Cardinals",
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "runsFor": 80,
+   "runsAgainst": 97
+  },
+  {
+   "rank": 15,
+   "team": "Minor Red Sox",
+   "wins": 5,
+   "losses": 7,
+   "ties": 1,
+   "runsFor": 73,
+   "runsAgainst": 84
+  },
+  {
+   "rank": 16,
+   "team": "Minor Rays",
+   "wins": 5,
+   "losses": 7,
+   "ties": 0,
+   "runsFor": 84,
+   "runsAgainst": 91
+  },
+  {
+   "rank": 17,
+   "team": "Minor Yankees",
+   "wins": 4,
+   "losses": 6,
+   "ties": 2,
+   "runsFor": 85,
+   "runsAgainst": 102
+  },
+  {
+   "rank": 18,
+   "team": "Minor Blue Jays",
+   "wins": 6,
+   "losses": 9,
+   "ties": 0,
+   "runsFor": 95,
+   "runsAgainst": 98
+  },
+  {
+   "rank": 19,
+   "team": "Minor Reds",
+   "wins": 5,
+   "losses": 8,
+   "ties": 0,
+   "runsFor": 74,
+   "runsAgainst": 112
+  },
+  {
+   "rank": 20,
+   "team": "Minor Dodgers",
+   "wins": 5,
+   "losses": 9,
+   "ties": 0,
+   "runsFor": 75,
+   "runsAgainst": 110
+  },
+  {
+   "rank": 21,
+   "team": "Minor Guardians",
+   "wins": 4,
+   "losses": 9,
+   "ties": 0,
+   "runsFor": 73,
+   "runsAgainst": 107
+  },
+  {
+   "rank": 22,
+   "team": "Minor Giants",
+   "wins": 3,
+   "losses": 9,
+   "ties": 0,
+   "runsFor": 61,
+   "runsAgainst": 107
+  },
+  {
+   "rank": 23,
+   "team": "Minor Royals",
+   "wins": 3,
+   "losses": 10,
+   "ties": 0,
+   "runsFor": 83,
+   "runsAgainst": 115
+  },
+  {
+   "rank": 24,
+   "team": "Minor Orioles",
+   "wins": 2,
+   "losses": 11,
+   "ties": 0,
+   "runsFor": 82,
+   "runsAgainst": 121
+  },
+  {
+   "rank": 25,
+   "team": "Minor Mets",
+   "wins": 1,
+   "losses": 10,
+   "ties": 0,
+   "runsFor": 46,
+   "runsAgainst": 125
+  }
+ ]
+}

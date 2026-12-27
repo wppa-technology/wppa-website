@@ -1,0 +1,8 @@
+[
+  {"label": "Play", "items": [["House league", "/house-league-divisions/"], ["Fall Ball", "/fallball/"], ["Travel baseball", "/travel-baseball/"], ["Travel softball", "/travel-softball/"], ["Age requirements", "/age-requirements/"], ["Rules and guidelines", "/rules/"]]},
+  {"label": "Register", "items": [["Registration and fees", "/registration/"], ["Refund policy", "/refund-policy/"], ["Parent code of conduct", "/code-of-conduct/"], ["Consent and waiver", "/consent-waiver-holdharmless/"], ["FAQs", "/faqs/"]]},
+  {"label": "Schedule", "items": [["Standings and brackets", "/schedule-standings/"], ["Key dates", "/key-dates/"], ["Field locations", "/field-locations/"]]},
+  {"label": "Volunteer", "items": [["Coaching", "/coaching/"], ["Umpiring", "/umpire/"], ["Pitch count app", "https://www.wppa.app/"]]},
+  {"label": "About", "items": [["Philosophy", "/philosophy/"], ["Board of directors", "/bod/"], ["History", "/history/"], ["League awards", "/league-awards/"], ["News", "/news/"], ["Lost and found", "/lost-and-found/"], ["Contact", "/contact-us/"]]},
+  {"label": "Sponsors", "url": "/sponsorship-and-donations/"}
+]

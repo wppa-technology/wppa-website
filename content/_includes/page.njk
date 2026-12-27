@@ -1,0 +1,10 @@
+---
+layout: base.njk
+---
+<div class="title"><div class="wrap"><h1>{{ title }}</h1></div></div>
+<div class="wrap body">
+{% if page.url.startsWith("/travel-baseball") %}<nav class="pick" aria-label="Travel baseball">
+{% for i in [["Overview", "/travel-baseball/"], ["Costs", "/travel-baseball-costs/"], ["Roadmap and development", "/travel-baseball-roadmap/"], ["Professional coaches", "/travel-baseball-pro-coach-bios/"]] %}<a href="{{ i[1] }}"{% if i[1] == page.url %} aria-current="page"{% endif %}>{{ i[0] }}</a>{% endfor %}
+</nav>{% endif %}
+{{ content | safe }}
+</div>

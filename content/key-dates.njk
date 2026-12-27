@@ -1,0 +1,15 @@
+---
+layout: page.njk
+title: Key dates
+permalink: /key-dates/
+---
+<h2>{{ keydates.season }}</h2>
+<ol class="dates">
+{% for d in keydates.dates %}<li{% if (d.end or d.date) < today %} class="past"{% endif %}><time datetime="{{ d.date }}">{{ d.date | dateRange(d.end) }}</time><span>{{ d.text }}{% if d.date == "2026-11-03" %} (<a href="{{ registration.baseball }}">baseball</a>, <a href="{{ registration.softball }}">softball</a>){% endif %}</span></li>
+{% endfor %}</ol>
+<h2>Board meetings</h2>
+<p>All parents that enroll a player in the program become members of the Welles Park Parents Association. A board that consists of officers approved per our by-laws make the operating decisions for the league. Any special or emergency board meetings will be posted here with 3 days notice. All board meetings open to the community will be posted.</p>
+<ol class="dates">
+{% for m in keydates.meetings | upcoming(today) %}<li><time datetime="{{ m.date }}">{{ m.date | weekday }}, {{ m.date | longDate }}</time><span>{{ m.time }}, {{ m.location }}{% if m.closed %} (closed meeting){% endif %}</span></li>
+{% endfor %}</ol>
+<p>For access to a virtual meeting, please contact <a href="mailto:president@wppachicago.org">president@wppachicago.org</a>.</p>

@@ -1,0 +1,11 @@
+---
+layout: page.njk
+title: Board of directors
+permalink: /bod/
+---
+<p>All parents that enroll their child in the program become members of the Welles Park Parents Association (WPPA). A board that consists of volunteer officers, directors and commissioners make the operating decisions. These volunteers, along with a representative of the park district staff, comprise the voting members of the WPPA board. Regular board meetings are held at the Welles Park Field House or virtually. A <a href="/key-dates/">schedule of upcoming board meetings</a> is available. All members of the WPPA are welcome to attend.</p>
+{% for g in board %}<h2>{{ g.group }}</h2>
+<ul class="people">
+{% for p in g.people %}<li><strong>{{ p.name }}</strong><span>{{ p.role }}</span><a href="mailto:{{ p.email }}">{{ p.email }}</a></li>
+{% endfor %}</ul>
+{% endfor %}

@@ -1,0 +1,39 @@
+{
+  "season": "Spring 2027",
+  "baseball": "https://go.teamsnap.com/forms/533106",
+  "softball": "https://go.teamsnap.com/forms/533143",
+  "phases": [
+    {
+      "from": "2026-11-03",
+      "to": "2026-12-31",
+      "open": true,
+      "headline": "Open for returning players",
+      "detail": "Returning players and siblings can register through December 31. New players start January 4."
+    },
+    {
+      "from": "2027-01-01",
+      "to": "2027-01-03",
+      "open": false,
+      "headline": "Opens January 4",
+      "detail": "Returning player registration has closed. New players can register starting January 4."
+    },
+    {
+      "from": "2027-01-04",
+      "to": "2027-01-31",
+      "open": true,
+      "headline": "Open to new players",
+      "detail": "First come, first served. The late fee starts February 1."
+    },
+    {
+      "from": "2027-02-01",
+      "to": "2027-03-31",
+      "open": true,
+      "headline": "Late registration",
+      "detail": "Late registration fees now apply. Some divisions may have a wait list."
+    }
+  ],
+  "closed": {
+    "headline": "See registration details",
+    "detail": "Dates and fees for each season are on the registration page."
+  }
+}

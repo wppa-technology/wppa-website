@@ -1,0 +1,6 @@
+---
+layout: page.njk
+title: News
+permalink: /news/
+---
+<ul class="dates">{% for p in collections.news | reverse %}<li><time datetime="{{ p.date.toISOString() }}">{{ p.date | longDate }}</time><span><a href="{{ p.url }}">{{ p.data.title }}</a></span></li>{% endfor %}</ul>

@@ -1,0 +1,9 @@
+---
+layout: base.njk
+---
+<div class="title"><div class="wrap"><h1>{{ title }}</h1></div></div>
+<div class="wrap body">
+<p class="quiet">{{ date | longDate }}</p>
+{{ content | safe }}
+<p><a href="/news/">All news</a></p>
+</div>

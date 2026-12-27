@@ -1,0 +1,88 @@
+{
+ "divisionId": 1042896,
+ "updated": "2026-12-27",
+ "source": "wppachicago.org snapshot",
+ "teams": [
+  {
+   "rank": 1,
+   "team": "8u - Skittles",
+   "wins": 12,
+   "losses": 2,
+   "ties": 0,
+   "runsFor": 145,
+   "runsAgainst": 74
+  },
+  {
+   "rank": 2,
+   "team": "8u - StarGazers 2026 Spring",
+   "wins": 11,
+   "losses": 3,
+   "ties": 0,
+   "runsFor": 164,
+   "runsAgainst": 118
+  },
+  {
+   "rank": 3,
+   "team": "8u - Snow Leopards",
+   "wins": 8,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 97,
+   "runsAgainst": 89
+  },
+  {
+   "rank": 4,
+   "team": "8u - Frozen Iguanas",
+   "wins": 7,
+   "losses": 6,
+   "ties": 0,
+   "runsFor": 99,
+   "runsAgainst": 86
+  },
+  {
+   "rank": 5,
+   "team": "8u - Lucky Dragon Feet",
+   "wins": 6,
+   "losses": 7,
+   "ties": 1,
+   "runsFor": 109,
+   "runsAgainst": 114
+  },
+  {
+   "rank": 6,
+   "team": "8u - Dolphins",
+   "wins": 5,
+   "losses": 6,
+   "ties": 1,
+   "runsFor": 96,
+   "runsAgainst": 89
+  },
+  {
+   "rank": 7,
+   "team": "8u - Fightin Cheetahs",
+   "wins": 4,
+   "losses": 8,
+   "ties": 1,
+   "runsFor": 60,
+   "runsAgainst": 108
+  },
+  {
+   "rank": 8,
+   "team": "8u - Royal Rebels",
+   "wins": 4,
+   "losses": 9,
+   "ties": 1,
+   "runsFor": 78,
+   "runsAgainst": 113
+  },
+  {
+   "rank": 9,
+   "team": "8u - Axolotls",
+   "wins": 1,
+   "losses": 10,
+   "ties": 0,
+   "runsFor": 28,
+   "runsAgainst": 81
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "wppa-website",
+  "version": "1.0.0",
+  "description": "wppachicago.org",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "sync": "node scripts/sync-standings.js",
+    "fetch-files": "node scripts/fetch-files.js"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}

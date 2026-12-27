@@ -1,0 +1,79 @@
+{
+ "divisionId": 1042149,
+ "updated": "2026-12-27",
+ "source": "wppachicago.org snapshot",
+ "teams": [
+  {
+   "rank": 1,
+   "team": "Virginia Cavaliers",
+   "wins": 13,
+   "losses": 2,
+   "ties": 0,
+   "runsFor": 159,
+   "runsAgainst": 57
+  },
+  {
+   "rank": 2,
+   "team": "Austin CC Riverbats",
+   "wins": 9,
+   "losses": 4,
+   "ties": 1,
+   "runsFor": 134,
+   "runsAgainst": 102
+  },
+  {
+   "rank": 3,
+   "team": "Ohio State Buckeyes",
+   "wins": 12,
+   "losses": 6,
+   "ties": 0,
+   "runsFor": 154,
+   "runsAgainst": 127
+  },
+  {
+   "rank": 4,
+   "team": "Ohio University Bobcats",
+   "wins": 8,
+   "losses": 8,
+   "ties": 1,
+   "runsFor": 153,
+   "runsAgainst": 169
+  },
+  {
+   "rank": 5,
+   "team": "Long Beach State Dirtbags",
+   "wins": 7,
+   "losses": 8,
+   "ties": 0,
+   "runsFor": 107,
+   "runsAgainst": 108
+  },
+  {
+   "rank": 6,
+   "team": "New Mexico Lobos",
+   "wins": 6,
+   "losses": 9,
+   "ties": 0,
+   "runsFor": 110,
+   "runsAgainst": 139
+  },
+  {
+   "rank": 7,
+   "team": "Michigan State University Spartans",
+   "wins": 3,
+   "losses": 9,
+   "ties": 1,
+   "runsFor": 64,
+   "runsAgainst": 124
+  },
+  {
+   "rank": 8,
+   "team": "Illinois Fighting Illini",
+   "wins": 1,
+   "losses": 13,
+   "ties": 1,
+   "runsFor": 98,
+   "runsAgainst": 153
+  }
+ ]
+}

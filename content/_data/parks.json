@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Welles Park",
+    "image": "Wellesnew-1.webp",
+    "width": 841,
+    "height": 667,
+    "note": ""
+  },
+  {
+    "name": "Winnemac Park",
+    "image": "Winnemac-Satellite.webp",
+    "width": 767,
+    "height": 783,
+    "note": ""
+  },
+  {
+    "name": "Horner Park",
+    "image": "Field-Locations-Art.webp",
+    "width": 508,
+    "height": 713,
+    "note": ""
+  },
+  {
+    "name": "Legion Park",
+    "image": "Legion-Satellite.webp",
+    "width": 570,
+    "height": 638,
+    "note": ""
+  },
+  {
+    "name": "Mather Park",
+    "image": "Mather-Satellite.webp",
+    "width": 552,
+    "height": 621,
+    "note": ""
+  },
+  {
+    "name": "River Park",
+    "image": "River-Satellite.webp",
+    "width": 478,
+    "height": 527,
+    "note": ""
+  },
+  {
+    "name": "Rogers Park",
+    "image": "Rogers.webp",
+    "width": 564,
+    "height": 757,
+    "note": ""
+  },
+  {
+    "name": "Brands Park",
+    "image": "Brands-Field-Locations-2.webp",
+    "width": 1000,
+    "height": 834,
+    "note": "All fields"
+  },
+  {
+    "name": "Kilbourn Park",
+    "image": "Kilbourn-Park.webp",
+    "width": 613,
+    "height": 1000,
+    "note": "All fields"
+  }
+]

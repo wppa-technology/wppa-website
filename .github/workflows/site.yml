@@ -1,0 +1,66 @@
+name: Update standings and publish site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 10 * * *" # every day, about 4 or 5 am in Chicago
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+
+      - name: Copy standings from TeamSnap
+        id: sync
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: npm run sync
+        env:
+          TEAMSNAP_TOKEN: ${{ secrets.TEAMSNAP_TOKEN }}
+
+      # GitHub switches off schedules in public repositories after 60 days without a commit.
+      # The monthly heartbeat keeps the daily job alive through the off-season.
+      - name: Save changes
+        if: github.event_name != 'push'
+        run: |
+          if [ $(( $(date +%s) - $(cat .heartbeat 2>/dev/null || echo 0) )) -gt 2592000 ]; then
+            date +%s > .heartbeat
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/_data/standings .heartbeat
+          git diff --cached --quiet || { git commit -m "Update standings" && git push; }
+
+      - id: pages
+        uses: actions/configure-pages@v6
+      - run: npm run build
+        env:
+          PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: _site }
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+      # The site still publishes with the last good standings, but the run is marked
+      # failed so that GitHub emails the repository owner.
+      - name: Report a failed standings copy
+        if: steps.sync.outcome == 'failure'
+        run: exit 1

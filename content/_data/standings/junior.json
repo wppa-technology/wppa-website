@@ -1,0 +1,214 @@
+{
+ "divisionId": 1042148,
+ "updated": "2026-12-27",
+ "source": "wppachicago.org snapshot",
+ "teams": [
+  {
+   "rank": 1,
+   "team": "Junior Dodgers",
+   "wins": 15,
+   "losses": 2,
+   "ties": 0,
+   "runsFor": 181,
+   "runsAgainst": 104
+  },
+  {
+   "rank": 2,
+   "team": "Junior White Sox",
+   "wins": 15,
+   "losses": 2,
+   "ties": 0,
+   "runsFor": 165,
+   "runsAgainst": 98
+  },
+  {
+   "rank": 3,
+   "team": "Junior Rangers",
+   "wins": 12,
+   "losses": 3,
+   "ties": 1,
+   "runsFor": 151,
+   "runsAgainst": 77
+  },
+  {
+   "rank": 4,
+   "team": "Junior Giants",
+   "wins": 9,
+   "losses": 3,
+   "ties": 0,
+   "runsFor": 132,
+   "runsAgainst": 95
+  },
+  {
+   "rank": 5,
+   "team": "Junior Guardians",
+   "wins": 10,
+   "losses": 4,
+   "ties": 0,
+   "runsFor": 144,
+   "runsAgainst": 87
+  },
+  {
+   "rank": 6,
+   "team": "Junior Mets",
+   "wins": 9,
+   "losses": 4,
+   "ties": 1,
+   "runsFor": 171,
+   "runsAgainst": 116
+  },
+  {
+   "rank": 7,
+   "team": "Junior Pirates",
+   "wins": 9,
+   "losses": 5,
+   "ties": 1,
+   "runsFor": 147,
+   "runsAgainst": 115
+  },
+  {
+   "rank": 8,
+   "team": "Junior Cardinals",
+   "wins": 7,
+   "losses": 4,
+   "ties": 2,
+   "runsFor": 99,
+   "runsAgainst": 109
+  },
+  {
+   "rank": 9,
+   "team": "Junior Rockies",
+   "wins": 8,
+   "losses": 5,
+   "ties": 1,
+   "runsFor": 145,
+   "runsAgainst": 113
+  },
+  {
+   "rank": 10,
+   "team": "Junior Mariners",
+   "wins": 7,
+   "losses": 5,
+   "ties": 2,
+   "runsFor": 114,
+   "runsAgainst": 101
+  },
+  {
+   "rank": 11,
+   "team": "Junior Tigers",
+   "wins": 9,
+   "losses": 7,
+   "ties": 0,
+   "runsFor": 150,
+   "runsAgainst": 138
+  },
+  {
+   "rank": 12,
+   "team": "Junior Red Sox",
+   "wins": 9,
+   "losses": 8,
+   "ties": 0,
+   "runsFor": 202,
+   "runsAgainst": 162
+  },
+  {
+   "rank": 13,
+   "team": "Junior Rays",
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "runsFor": 110,
+   "runsAgainst": 113
+  },
+  {
+   "rank": 14,
+   "team": "Junior Yankees",
+   "wins": 6,
+   "losses": 7,
+   "ties": 1,
+   "runsFor": 145,
+   "runsAgainst": 152
+  },
+  {
+   "rank": 15,
+   "team": "Junior Angels",
+   "wins": 5,
+   "losses": 8,
+   "ties": 1,
+   "runsFor": 106,
+   "runsAgainst": 114
+  },
+  {
+   "rank": 16,
+   "team": "Junior Brewers",
+   "wins": 4,
+   "losses": 8,
+   "ties": 0,
+   "runsFor": 89,
+   "runsAgainst": 125
+  },
+  {
+   "rank": 17,
+   "team": "Junior Cubs",
+   "wins": 5,
+   "losses": 10,
+   "ties": 0,
+   "runsFor": 133,
+   "runsAgainst": 159
+  },
+  {
+   "rank": 18,
+   "team": "Junior Royals",
+   "wins": 4,
+   "losses": 9,
+   "ties": 0,
+   "runsFor": 79,
+   "runsAgainst": 134
+  },
+  {
+   "rank": 19,
+   "team": "Junior Twins",
+   "wins": 3,
+   "losses": 10,
+   "ties": 1,
+   "runsFor": 77,
+   "runsAgainst": 122
+  },
+  {
+   "rank": 20,
+   "team": "Junior Blue Jays",
+   "wins": 3,
+   "losses": 11,
+   "ties": 0,
+   "runsFor": 106,
+   "runsAgainst": 159
+  },
+  {
+   "rank": 21,
+   "team": "Junior Padres",
+   "wins": 2,
+   "losses": 11,
+   "ties": 0,
+   "runsFor": 58,
+   "runsAgainst": 133
+  },
+  {
+   "rank": 22,
+   "team": "Junior Phillies",
+   "wins": 2,
+   "losses": 11,
+   "ties": 0,
+   "runsFor": 68,
+   "runsAgainst": 158
+  },
+  {
+   "rank": 23,
+   "team": "Junior Reds",
+   "wins": 0,
+   "losses": 12,
+   "ties": 1,
+   "runsFor": 58,
+   "runsAgainst": 140
+  }
+ ]
+}

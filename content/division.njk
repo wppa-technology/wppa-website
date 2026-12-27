@@ -1,0 +1,27 @@
+---
+pagination:
+  data: divisions
+  size: 1
+  alias: d
+layout: page.njk
+permalink: "/schedule-and-standings-{{ d.slug }}/"
+eleventyComputed:
+  title: "{{ d.name }}"
+---
+{% set s = standings[d.slug] %}
+<nav class="pick" aria-label="{{ d.group }}">{% for x in divisions | inGroup(d.group) %}<a href="/schedule-and-standings-{{ x.slug }}/"{% if x.slug == d.slug %} aria-current="page"{% endif %}>{{ x.label }}</a>{% endfor %}</nav>
+{% if s %}
+<h2>{{ d.season }} standings</h2>
+<div class="scoreboard"><table>
+<thead><tr><th scope="col">Rank</th><th scope="col">Team</th><th scope="col">W</th><th scope="col">L</th><th scope="col">T</th>{% if s.teams[0].runsFor != undefined %}<th scope="col" class="opt">RF</th><th scope="col" class="opt">RA</th>{% endif %}<th scope="col">Win %</th></tr></thead>
+<tbody>
+{% for t in s.teams %}<tr><td>{{ t.rank }}</td><th scope="row">{{ t.team }}</th><td>{{ t.wins }}</td><td>{{ t.losses }}</td><td>{{ t.ties }}</td>{% if t.runsFor != undefined %}<td class="opt">{{ t.runsFor }}</td><td class="opt">{{ t.runsAgainst }}</td>{% endif %}<td>{{ t | pct }}</td></tr>
+{% endfor %}</tbody></table></div>
+<p class="quiet">Ranked in TeamSnap’s order, which counts a tie as half a win. Copied from TeamSnap {{ s.updated | longDate }}.</p>
+{% else %}
+<p>WPPA doesn’t publish standings for this division. Coaches and families can find game times in the TeamSnap app.</p>
+{% endif %}
+{% if d.bracket %}
+<h2>Playoff bracket</h2>
+<p><a class="btn" href="{{ d.bracket }}">Open the {{ d.season }} bracket</a></p>
+{% endif %}

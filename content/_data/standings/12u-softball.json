@@ -1,0 +1,79 @@
+{
+ "divisionId": 1042898,
+ "updated": "2026-12-27",
+ "source": "wppachicago.org snapshot",
+ "teams": [
+  {
+   "rank": 1,
+   "team": "12U Notre Dame",
+   "wins": 14,
+   "losses": 0,
+   "ties": 1,
+   "runsFor": 197,
+   "runsAgainst": 110
+  },
+  {
+   "rank": 2,
+   "team": "12U Sparks",
+   "wins": 11,
+   "losses": 3,
+   "ties": 1,
+   "runsFor": 162,
+   "runsAgainst": 100
+  },
+  {
+   "rank": 3,
+   "team": "12U Lucky Dragon Feet",
+   "wins": 8,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 100,
+   "runsAgainst": 98
+  },
+  {
+   "rank": 4,
+   "team": "12U Firestorm",
+   "wins": 7,
+   "losses": 6,
+   "ties": 0,
+   "runsFor": 149,
+   "runsAgainst": 127
+  },
+  {
+   "rank": 5,
+   "team": "12U Ballers",
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "runsFor": 147,
+   "runsAgainst": 154
+  },
+  {
+   "rank": 6,
+   "team": "12U Rubber Ducks",
+   "wins": 3,
+   "losses": 9,
+   "ties": 0,
+   "runsFor": 92,
+   "runsAgainst": 122
+  },
+  {
+   "rank": 7,
+   "team": "12U Fighting Tigers",
+   "wins": 3,
+   "losses": 10,
+   "ties": 0,
+   "runsFor": 115,
+   "runsAgainst": 170
+  },
+  {
+   "rank": 8,
+   "team": "12U Polar Bears",
+   "wins": 1,
+   "losses": 11,
+   "ties": 0,
+   "runsFor": 87,
+   "runsAgainst": 164
+  }
+ ]
+}

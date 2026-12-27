@@ -1,0 +1,14 @@
+---
+layout: page.njk
+title: Standings and brackets
+permalink: /schedule-standings/
+---
+<p>Schedules and scores live in TeamSnap. Standings here are copied from TeamSnap once a day during the season.</p>
+{% for g in divisions | groups %}
+<h2>{{ g }}</h2>
+<div class="scores plain">
+{% for d in divisions | inGroup(g) %}{% set s = standings[d.slug] %}
+  <a href="/schedule-and-standings-{{ d.slug }}/"><span class="lab">{{ d.label }}</span>{% if s and d.season %}<span class="team">{{ s.teams[0].team }}</span><span class="rec">{{ s.teams[0].wins }}–{{ s.teams[0].losses }}{% if s.teams[0].ties %}–{{ s.teams[0].ties }}{% endif %}</span>{% else %}<span class="team quiet">No standings kept</span>{% endif %}</a>
+{% endfor %}
+</div>
+{% endfor %}

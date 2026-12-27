@@ -1,0 +1,111 @@
+{
+  "season": "2027 spring season",
+  "dates": [
+    {
+      "date": "2026-11-03",
+      "text": "Registration opens for returning players and siblings"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Registration closes for returning players and siblings"
+    },
+    {
+      "date": "2027-01-04",
+      "text": "Registration for new players opens"
+    },
+    {
+      "date": "2027-04-01",
+      "text": "Teams can hold informal non-practice gatherings"
+    },
+    {
+      "date": "2027-04-05",
+      "text": "Practices can begin, pending CPD approval"
+    },
+    {
+      "date": "2027-04-24",
+      "end": "2027-04-25",
+      "text": "Opening weekend for house softball and house baseball (other than Rookie Division)"
+    },
+    {
+      "date": "2027-05-01",
+      "end": "2027-05-02",
+      "text": "Opening weekend for Rookie Division"
+    },
+    {
+      "date": "2027-06-21",
+      "text": "Start of house playoffs"
+    },
+    {
+      "date": "2027-07-10",
+      "text": "All-Star Games, Home Run Derbies and End of Year Celebration"
+    }
+  ],
+  "meetings": [
+    {
+      "date": "2026-12-10",
+      "time": "7:30 PM",
+      "location": "Zoom",
+      "closed": false
+    },
+    {
+      "date": "2027-01-14",
+      "time": "7:30 PM",
+      "location": "Welles Park Fieldhouse",
+      "closed": false
+    },
+    {
+      "date": "2027-02-04",
+      "time": "7:30 PM",
+      "location": "Welles Park Fieldhouse",
+      "closed": false
+    },
+    {
+      "date": "2027-03-04",
+      "time": "7:30 PM",
+      "location": "Welles Park Fieldhouse",
+      "closed": false
+    },
+    {
+      "date": "2027-04-08",
+      "time": "7:30 PM",
+      "location": "Zoom",
+      "closed": false
+    },
+    {
+      "date": "2027-05-06",
+      "time": "7:30 PM",
+      "location": "Welles Park Fieldhouse",
+      "closed": false
+    },
+    {
+      "date": "2027-06-03",
+      "time": "7:30 PM",
+      "location": "Welles Park Fieldhouse",
+      "closed": false
+    },
+    {
+      "date": "2027-07-15",
+      "time": "7:30 PM",
+      "location": "Welles Park Fieldhouse",
+      "closed": false
+    },
+    {
+      "date": "2027-09-02",
+      "time": "7:30 PM",
+      "location": "Welles Park Fieldhouse",
+      "closed": false
+    },
+    {
+      "date": "2027-10-07",
+      "time": "7:30 PM",
+      "location": "Welles Park Fieldhouse",
+      "closed": true
+    },
+    {
+      "date": "2027-11-04",
+      "time": "7:30 PM",
+      "location": "Welles Park Fieldhouse",
+      "closed": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+---
+layout: page.njk
+title: Field locations
+permalink: /field-locations/
+---
+<p>Welles Park is our home, and games and practices are also held at other north side parks. Check the field number in TeamSnap against the map for that park.</p>
+<nav class="pick" aria-label="Parks">{% for p in parks %}<a href="#{{ p.name | slugify }}">{{ p.name }}</a>{% endfor %}</nav>
+<div class="parks">
+{% for p in parks %}<section id="{{ p.name | slugify }}"><h2>{{ p.name }}</h2>
+<p><a href="https://www.google.com/maps/search/?api=1&query={{ (p.name + ', Chicago, IL') | urlencode }}">Get directions</a></p>
+<img src="/img/{{ p.image }}" width="{{ p.width }}" height="{{ p.height }}" alt="Aerial map of {{ p.name }} with field numbers marked" loading="lazy"></section>
+{% endfor %}</div>

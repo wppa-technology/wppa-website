@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
+<meta name="description" content="{{ description or 'Youth baseball and softball in Welles Park and across Chicago’s north side, run by parent volunteers.' }}">
+{% if site.preview %}<meta name="robots" content="noindex">
+{% endif %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ title or site.name }}">
+<meta property="og:image" content="{{ site.url }}/img/Major-Panoramic-scaled.webp">
+<link rel="icon" href="/img/cropped-WPPA-Generic-Logo-BW-twitter.webp">
+<link rel="preload" href="/fonts/big-shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% if site.preview %}<p class="preview">Preview for board review. The current site is still <a href="https://www.wppachicago.org/">wppachicago.org</a>.</p>
+{% endif %}<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/img/WPPA-Generic-Logo-White-Transparent.webp" width="640" height="457" alt="Welles Park Parents Association home"></a>
+    <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      {%- for n in nav %}
+      {%- if n.url %}
+      <a class="solo" href="{{ n.url }}">{{ n.label }}</a>
+      {%- else %}
+      <details name="nav"><summary>{{ n.label }}</summary>
+        <ul>{% for i in n.items %}<li><a href="{{ i[1] }}"{% if i[1] == page.url %} aria-current="page"{% endif %}>{{ i[0] }}</a></li>{% endfor %}</ul>
+      </details>
+      {%- endif %}
+      {%- endfor %}
+    </nav>
+  </div>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="foot">
+  <div class="wrap cols">
+    <div>
+      <img src="/img/WPPA-Generic-Logo-White-Transparent.webp" width="640" height="457" alt="">
+    </div>
+    <address>
+      <strong>{{ site.name }}</strong><br>
+      {% for l in site.address %}{{ l }}<br>{% endfor %}
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </address>
+    <ul>
+      <li><a href="/registration/">Registration</a></li>
+      <li><a href="/schedule-standings/">Standings and brackets</a></li>
+      <li><a href="/field-locations/">Field locations</a></li>
+      <li><a href="/bod/">Contact a commissioner</a></li>
+    </ul>
+    <ul>
+      <li><a href="{{ site.facebook }}">Facebook</a></li>
+      <li><a href="{{ site.twitter }}">Twitter</a></li>
+      <li><a href="{{ site.donate }}">Donate</a></li>
+      <li><a href="/privacy-policy/">Privacy policy</a></li>
+    </ul>
+  </div>
+  <p class="wrap fine">© {{ today | truncate(4, true, "") }} {{ site.name }}, a 501(c)(3) nonprofit. WPPA is run by parent volunteers and is not affiliated with the City of Chicago or the Chicago Park District.</p>
+</footer>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

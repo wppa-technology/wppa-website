@@ -1,0 +1,86 @@
+---
+layout: base.njk
+permalink: /
+---
+{% set ph = registration | phase(today) %}
+<section class="hero">
+  <img src="/img/Major-Panoramic-scaled.webp" width="1500" height="844" alt="A house league game at Welles Park, seen from the shade of a tree along the foul line" fetchpriority="high">
+  <div class="wrap"><h1>Baseball and softball for north side kids, run by their parents since 1990</h1></div>
+</section>
+<section class="board" aria-label="What’s next">
+  <div class="wrap">
+    <div class="panel">
+      <div class="status">
+        <h2>{{ registration.season }} registration</h2>
+        <p class="big">{{ ph.headline }}</p>
+        <p>{{ ph.detail }}</p>
+        <p class="acts">
+          {% if ph.open %}<a class="btn" href="{{ registration.baseball }}">Register for baseball</a>
+          <a class="btn soft" href="{{ registration.softball }}">Register for softball</a>
+          {% else %}<a class="btn" href="/registration/">Registration details</a>{% endif %}
+        </p>
+        <p><a href="/registration/">Fees and wait list</a> <a href="/age-requirements/">Find your age division</a></p>
+      </div>
+      <div class="next">
+        <h2>Coming up</h2>
+        <ol>
+        {% for d in keydates.dates | upcoming(today, 4) %}
+          <li><span class="tile"><b>{{ d.date | day }}</b>{{ d.date | mon }}</span> <span>{{ d.text }}</span></li>
+        {% endfor %}
+        </ol>
+        <p><a href="/key-dates/">All key dates and board meetings</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="wrap programs">
+  <h2>Ways to play</h2>
+  <div class="two">
+    <article class="base">
+      <img src="/img/WPPA-Baseball-Color-Logo-Master.webp" width="560" height="400" alt="" loading="lazy">
+      <h3><a href="/house-league-divisions/">House baseball</a></h3>
+      <p>Six spring and summer divisions: Rookie, Junior, Minor, Major, Senior and Liberty. About 12 games, mostly on weekends, with playoffs in every division but Rookie.</p>
+    </article>
+    <article class="softb">
+      <img src="/img/WPPA-Softball-Color-Logo-Master.webp" width="560" height="400" alt="" loading="lazy">
+      <h3><a href="/house-league-divisions/">House softball</a></h3>
+      <p>8U, 10U, 12U and 14U divisions in spring and summer. About 12 games, mostly on weekends, with playoffs in every division.</p>
+    </article>
+  </div>
+  <ul class="more">
+    <li><h3><a href="/fallball/">Fall Ball</a></h3><p>A more casual season from August through October. Coaches can build a team around friends.</p></li>
+    <li><h3><a href="/travel-baseball/">Travel baseball</a></h3><p>Tryout-based teams from 8U through 14U, with winter training.</p></li>
+    <li><h3><a href="/travel-softball/">Travel softball</a></h3><p>WPPA Warriors All-Star teams, with practices and games on the north side.</p></li>
+  </ul>
+</section>
+<section class="lead">
+  <div class="wrap">
+    {% set shown = divisions | inGroup(site.homeStandings) %}<h2>On top in {{ shown[0].season | lower }}</h2>
+    <p>Leaders in each {{ site.homeStandings | lower }} division.</p>
+    <div class="scores">
+    {% for d in shown %}{% set s = standings[d.slug] %}{% if s and d.season %}
+      <a href="/schedule-and-standings-{{ d.slug }}/"><span class="lab">{{ d.label }}</span><span class="team">{{ s.teams[0].team }}</span><span class="rec">{{ s.teams[0].wins }}–{{ s.teams[0].losses }}{% if s.teams[0].ties %}–{{ s.teams[0].ties }}{% endif %}</span></a>
+    {% endif %}{% endfor %}
+    </div>
+    <p><a href="/schedule-standings/">All standings and brackets</a></p>
+  </div>
+</section>
+<section class="wrap split">
+  <img src="/img/Winn-Corner-LF-POV-scaled.webp" width="900" height="506" alt="Families watching a game from the shade" loading="lazy">
+  <div>
+    <h2>It takes a park</h2>
+    <p>WPPA is 100% volunteer run. Every parent who enrolls a player is a member, and all members are welcome at board meetings.</p>
+    <ul>
+      <li><a href="/coaching/">Coach a team</a></li>
+      <li><a href="/umpire/">Train as an umpire</a> (players 13 and up)</li>
+      <li><a href="/sponsorship-and-donations/">Sponsor a team or donate</a></li>
+    </ul>
+    <h3>News</h3>
+    <ul>{% for p in collections.news | reverse %}{% if loop.index <= 3 %}<li><a href="{{ p.url }}">{{ p.data.title }}</a>, {{ p.date | longDate }}</li>{% endif %}{% endfor %}</ul>
+  </div>
+</section>
+<section class="wrap">
+  <h2>Our sponsors</h2>
+  <p>Sponsors help keep fees reasonable for every family. Please support them in turn.</p>
+  {% include "sponsors.njk" %}
+</section>

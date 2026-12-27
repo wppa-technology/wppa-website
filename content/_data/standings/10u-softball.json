@@ -1,0 +1,115 @@
+{
+ "divisionId": 1042897,
+ "updated": "2026-12-27",
+ "source": "wppachicago.org snapshot",
+ "teams": [
+  {
+   "rank": 1,
+   "team": "10u - Ponytail Express",
+   "wins": 14,
+   "losses": 1,
+   "ties": 0,
+   "runsFor": 175,
+   "runsAgainst": 67
+  },
+  {
+   "rank": 2,
+   "team": "10u - Orioles",
+   "wins": 11,
+   "losses": 2,
+   "ties": 0,
+   "runsFor": 150,
+   "runsAgainst": 74
+  },
+  {
+   "rank": 3,
+   "team": "10U - Party Animals - Spring 2026",
+   "wins": 9,
+   "losses": 3,
+   "ties": 0,
+   "runsFor": 97,
+   "runsAgainst": 57
+  },
+  {
+   "rank": 4,
+   "team": "10u - StarGazers 2026 Spring",
+   "wins": 8,
+   "losses": 4,
+   "ties": 0,
+   "runsFor": 95,
+   "runsAgainst": 72
+  },
+  {
+   "rank": 5,
+   "team": "10U Fightin Froggies",
+   "wins": 8,
+   "losses": 5,
+   "ties": 0,
+   "runsFor": 97,
+   "runsAgainst": 91
+  },
+  {
+   "rank": 6,
+   "team": "10u - Golden Bears",
+   "wins": 8,
+   "losses": 7,
+   "ties": 1,
+   "runsFor": 123,
+   "runsAgainst": 103
+  },
+  {
+   "rank": 7,
+   "team": "10u - Diamond Crushers",
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "runsFor": 113,
+   "runsAgainst": 121
+  },
+  {
+   "rank": 8,
+   "team": "10u - Lucky Dragon Feet",
+   "wins": 5,
+   "losses": 8,
+   "ties": 0,
+   "runsFor": 82,
+   "runsAgainst": 112
+  },
+  {
+   "rank": 9,
+   "team": "10u - Double Bubbles",
+   "wins": 5,
+   "losses": 8,
+   "ties": 0,
+   "runsFor": 93,
+   "runsAgainst": 132
+  },
+  {
+   "rank": 10,
+   "team": "10u - Thunderbolts",
+   "wins": 4,
+   "losses": 7,
+   "ties": 2,
+   "runsFor": 72,
+   "runsAgainst": 105
+  },
+  {
+   "rank": 11,
+   "team": "10u - Snow Leopards",
+   "wins": 0,
+   "losses": 11,
+   "ties": 1,
+   "runsFor": 43,
+   "runsAgainst": 137
+  },
+  {
+   "rank": 12,
+   "team": "10u - Fireflies",
+   "wins": 0,
+   "losses": 11,
+   "ties": 0,
+   "runsFor": 48,
+   "runsAgainst": 101
+  }
+ ]
+}
